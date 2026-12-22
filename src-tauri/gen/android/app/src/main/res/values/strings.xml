@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">"Blink Viewer"</string>
+    <string name="main_activity_title">"Blink Viewer"</string>
+</resources>

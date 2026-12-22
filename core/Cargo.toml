@@ -1,0 +1,23 @@
+[package]
+name = "blink-core"
+version = "0.1.0"
+edition = "2021"
+description = "Blink cloud client, media cache and live relay (no UI dependency)"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "time", "sync", "io-util", "macros"] }
+tokio-stream = "0.1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "cookies", "json"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "query"] }
+anyhow = "1"
+base64 = "0.22"
+sha2 = "0.10"
+rand = "0.8"
+uuid = { version = "1", features = ["v4"] }
+url = "2"
+bytes = "1"
+ring = "0.17"

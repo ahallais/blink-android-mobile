@@ -1,0 +1,19 @@
+[package]
+name = "blink-viewer"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight unofficial Android viewer for Blink cameras"
+
+[lib]
+name = "blink_viewer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+blink-core = { path = "../core" }
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
