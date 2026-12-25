@@ -178,7 +178,7 @@ dependencies = [
 
 [[package]]
 name = "blink-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "axum",
@@ -200,7 +200,7 @@ dependencies = [
 
 [[package]]
 name = "blink-viewer"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "blink-core",

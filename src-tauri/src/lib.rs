@@ -288,6 +288,12 @@ fn stop_live_inner(app: &App) {
     if let Some(s) = app.live.lock().unwrap().take() {
         s.task.abort();
         app.media.lives.lock().unwrap().remove(&s.sid);
+        if let Some(command) = s.command {
+            let blink = app.blink.clone();
+            tauri::async_runtime::spawn(async move {
+                live::command_done(&blink, s.network, command).await;
+            });
+        }
     }
 }
 

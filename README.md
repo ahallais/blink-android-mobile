@@ -17,7 +17,7 @@ A lightweight unofficial Android client for Blink cameras, for phones with Andro
 Download the APK from the **Releases** page to the phone and open it (allow "install unknown apps"), or:
 
 ```sh
-adb install -r BlinkViewer-0.1.0-mobile.apk
+adb install -r BlinkViewer-0.1.1-mobile.apk
 ```
 
 Saving clips needs Android 11 or later. They go to `Movies/Blink Clips` and show up in the gallery.
